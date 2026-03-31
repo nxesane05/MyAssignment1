@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="buttonGetSuggestion" type="id" />
+    <item name="editTextTimeOfDay" type="id" />
+    <item name="textViewSuggestion" type="id" />
+    <item name="buttonReset" type="id" />
+</resources>
